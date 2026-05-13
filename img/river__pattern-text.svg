@@ -1,0 +1,9 @@
+<svg width="544" height="96" viewBox="0 0 544 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="32" y="32" width="32" height="32" fill="#FFE6CA"/>
+<rect width="32" height="32" fill="#FFE6CA"/>
+<rect y="64" width="32" height="32" fill="#FFE6CA"/>
+<rect width="416" height="96" transform="translate(64)" fill="#FFE6CA"/>
+<rect width="32" height="32" transform="matrix(-1 0 0 1 512 32)" fill="#FFE6CA"/>
+<rect width="32" height="32" transform="matrix(-1 0 0 1 544 0)" fill="#FFE6CA"/>
+<rect width="32" height="32" transform="matrix(-1 0 0 1 544 64)" fill="#FFE6CA"/>
+</svg>
